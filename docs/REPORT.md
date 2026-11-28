@@ -43,26 +43,39 @@ Trang Sand hiển thị nội dung portfolio cá nhân, hoạt động trên mà
 
 ### 3.2. Trang cá nhân của Thư Anh
 
-Trang cá nhân giới thiệu Thư Anh, sinh viên năm hai ngành Công nghệ thông tin tại Trường Đại học Khoa học Tự nhiên. Hình minh họa chú cáo xuất hiện ở phần mở đầu, bên cạnh lời giới thiệu về sở thích khám phá điều mới và lắng nghe những góc nhìn khác nhau. Trên trang chủ nhóm, hồ sơ được liên kết dưới tên **Thư Nguyễn**.
+Trang cá nhân giới thiệu Thư Anh, sinh viên năm hai ngành Công nghệ thông tin tại Trường Đại học Khoa học Tự nhiên. Người xem có thể mở hồ sơ từ thẻ **Thư Nguyễn** trên trang chủ nhóm.
 
-**Công việc đã thực hiện**
+**Nội dung trang**
 
-- **Tám sở thích.** Các thẻ trải dài từ đọc sách, xem phim và nghe nhạc đến AI và công nghệ. Khi rê chuột lên một thẻ, ảnh minh họa của sở thích đó hiện ra.
-- **Mục tiêu học tập và hành trình phát triển.** Thư Anh chia sẻ mong muốn mở rộng hiểu biết và tiến bộ từng ngày theo nhịp riêng. Phần “Little by little, day by day” trình bày bốn định hướng qua các thẻ có hình cây minh họa.
-- **Liên hệ.** Các nút có biểu tượng dẫn đến Facebook và Instagram hoặc mở thông tin điện thoại ngay trên trang.
+| Phần | Nội dung và tương tác |
+| --- | --- |
+| Giới thiệu | Chia sẻ niềm yêu thích khám phá điều mới và lắng nghe những góc nhìn khác nhau, kèm hình minh họa chú cáo. |
+| Sở thích | Tám thẻ, từ đọc sách, xem phim và nghe nhạc đến AI và công nghệ. Ảnh minh họa hiện khi rê chuột lên từng thẻ. |
+| Mục tiêu học tập | Chia sẻ mong muốn mở rộng hiểu biết và tiến bộ từng ngày theo nhịp riêng. |
+| Hành trình phát triển | Mục “Little by little, day by day” trình bày bốn định hướng cá nhân bằng các thẻ có hình cây. |
+| Liên hệ | Có nút mở Facebook, Instagram và thông tin điện thoại. |
 
 **Kết quả**
 
-Thư Anh dùng CSS để bố cục tự điều chỉnh theo chiều rộng màn hình và tinh chỉnh khung xem trước theo hình dáng của từng ảnh. Phiên bản đầy đủ của hồ sơ nằm trên nhánh `feature/page-thu-anh`.
+Bố cục điều chỉnh theo chiều rộng màn hình. Khung xem trước thay đổi theo hình dáng của ảnh minh họa, chẳng hạn khung tròn cho ảnh ở thẻ chiêm tinh.
 
-**Minh chứng**
+#### 3.2.1. Minh chứng trang cá nhân Thư Anh
 
-- [Nhánh `feature/page-thu-anh`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-anh)
+**Nhánh**
+
+- [Nhánh `feature/page-thu-anh`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-anh) và [lịch sử commit trên nhánh](https://github.com/Zoto1/TDTT-miniprj/commits/feature/page-thu-anh/).
+
+**Tệp và thư mục**
+
 - [Tệp `members/thu-anh.html`](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thu-anh.html)
 - Thư mục `members/thuanh_images/` chứa 13 tệp PNG, gồm hình chú cáo, tám ảnh sở thích, hình cây và ba biểu tượng liên hệ. [Xem thư mục ảnh trên GitHub](https://github.com/Zoto1/TDTT-miniprj/tree/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images)
 - Một số tệp ảnh tiêu biểu được sử dụng trực tiếp trong trang. [Hình chú cáo ở phần giới thiệu](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images/fox.png), [ảnh xem trước của sở thích đọc sách](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images/book.png), [hình cây ở phần hành trình phát triển](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images/tree.png)
 - Trang chủ nhóm liên kết đến hồ sơ Thư Anh từ thẻ thành viên Thư Nguyễn. [Xem đoạn mã liên kết trong `index.html`](https://github.com/Zoto1/TDTT-miniprj/blob/d8d43e3/index.html#L71-L79)
+
+**Commit**
+
 - [Commit `17e1086` tạo trang cá nhân](https://github.com/Zoto1/TDTT-miniprj/commit/17e10865b48ebb18a5cc7d599e53b705812c3ea8)
+- [Commit `0b98c5f` cập nhật trang cá nhân](https://github.com/Zoto1/TDTT-miniprj/commit/0b98c5fb294e0649d3ef0bb32b2bfdad08bdeb8a)
 - [Commit `99e84ff` hoàn thiện hồ sơ và thêm ảnh tương tác](https://github.com/Zoto1/TDTT-miniprj/commit/99e84ffa3b585e1967546beaa4f91f16fa033f98)
 - [Commit `e75a878` tinh chỉnh bố cục ảnh xem trước](https://github.com/Zoto1/TDTT-miniprj/commit/e75a878ba3213ce3f29dd142cda4b691d824076a)
 
