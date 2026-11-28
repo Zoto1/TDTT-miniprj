@@ -11,8 +11,9 @@ Nhóm 1 xây dựng một website tĩnh giới thiệu nhóm và sáu thành vi�
 
 | Thành viên | Nhiệm vụ | Đóng góp hiện tại | Minh chứng |
 | --- | --- | --- | --- |
-| Sand (Harvey Huynh) | Xây dựng trang cá nhân | Đã xây dựng trang portfolio Sand và thêm ảnh đại diện trên feature branch | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-sand), [Commit 42737b7](https://github.com/Zoto1/TDTT-miniprj/commit/42737b77c13c3f1df3751e0d742aa83000910f7a) |
+| Sand (Harvey Huynh) | Task 2, Task 3 — Xây dựng trang cá nhân | Đã xây dựng trang portfolio Sand và thêm ảnh đại diện trên feature branch | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-sand), [Commit 42737b7](https://github.com/Zoto1/TDTT-miniprj/commit/42737b77c13c3f1df3751e0d742aa83000910f7a) |
 | Huy Khánh (`@DrakyNeUwU`) | Xây dựng trang chủ `index.html`, điều hướng chung và trang cá nhân `members/khanh.html` | Hoàn thiện trang chủ Nhóm 1 (kèm dark/light theme, ảnh nhóm, thẻ 6 thành viên, phần đồ án chung) và trang portfolio cá nhân tích hợp CV cùng hiệu ứng chuyển cảnh mượt | [PR #5](https://github.com/Zoto1/TDTT-miniprj/pull/5), [PR #6](https://github.com/Zoto1/TDTT-miniprj/pull/6), [Commit bd8907b](https://github.com/Zoto1/TDTT-miniprj/commit/bd8907b9cd05af73a67c489e40bba2397d93c699), [Commit 88e987e](https://github.com/Zoto1/TDTT-miniprj/commit/88e987e1bc2a4c2fe7caeda9b2d15b95693f46fb) |
+| Thư Lê | Task 2, Task 3, Task 4 — Trang portfolio và merge conflict | Dựng trang portfolio theo Figma (hero, 10 things, Contact), tách CSS/assets, thêm hiệu ứng; cùng Thư Anh tạo và resolve conflict trên tiêu đề `index.html` | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-le), [Commit 02e9ead](https://github.com/Zoto1/TDTT-miniprj/commit/02e9eaded0d86ba692e2398a95f591e45100e2ea), [Conflict branch](https://github.com/Zoto1/TDTT-miniprj/tree/merge-conflict-situation), [Resolve 9c1e099](https://github.com/Zoto1/TDTT-miniprj/commit/9c1e09993bcfd4d6489e06a7dad5653ef1205a78) |
 
 > Các thành viên khác bổ sung hàng đóng góp của mình vào bảng trên.
 
@@ -66,3 +67,28 @@ Trang Sand hiển thị nội dung portfolio cá nhân, hoạt động trên mà
   - [`b2aa106 - Remove Hero top-right CTA and add Fixed Stage scrubbed clip-path scroll transitions`](https://github.com/Zoto1/TDTT-miniprj/commit/b2aa106)
   - [`88e987e - Focus course version of khanh.html on Group 1 project and concise About section`](https://github.com/Zoto1/TDTT-miniprj/commit/88e987e1bc2a4c2fe7caeda9b2d15b95693f46fb)
 - File chính: [`index.html`](https://github.com/Zoto1/TDTT-miniprj/blob/main/index.html), [`assets/style.css`](https://github.com/Zoto1/TDTT-miniprj/blob/main/assets/style.css), [`members/khanh.html`](https://github.com/Zoto1/TDTT-miniprj/blob/feature/page-khanh-review/members/khanh.html)
+
+### 3.3. Trang portfolio cá nhân của Thư Lê
+
+**Công việc đã thực hiện**
+
+- Tạo trang cá nhân tại `members/thu-le.html` từ frame thiết kế Figma `1440x4180`, gồm 3 phần: hero giới thiệu, bảng “10 things you need to know about me” và Contact.
+- Tách stylesheet riêng tại `assets/thu-le.css`, dùng font local trong `fonts/` và ảnh/assets Figma trong `TLimages/`; dọn các file trùng ở root.
+- Dựng nền texture giấy cho phần “10 things” với lớp phủ xanh `20%` đúng thiết kế Figma.
+- Thêm hiệu ứng: chữ About → Melanie Le, ảnh hero tỏa ra từ tâm (star effect), tiêu đề và từng ô “10 things” hiện khi cuộn tới; có hỗ trợ `prefers-reduced-motion`.
+- Tham gia Task 4: cùng Thư Anh tạo conflict có chủ đích trên tiêu đề `index.html` tại branch `merge-conflict-situation`, sau đó phối hợp resolve bằng “accept both”.
+
+**Kết quả**
+
+Trang Thư Lê hiển thị đúng bố cục thiết kế trên desktop và mobile, có liên kết về trang chủ nhóm. Conflict trên `index.html` đã được giải quyết; working tree sạch và lịch sử commit thể hiện đóng góp của cả Thư Anh lẫn Thư Lê.
+
+**Minh chứng**
+
+- Feature branch: [`feature/page-thu-le`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-le)
+- Commit: [`5b1e1a4 - add picture page`](https://github.com/Zoto1/TDTT-miniprj/commit/5b1e1a49f0cf75836b610575e8b530ac222517df), [`4a5e655 - page 10 facts you need to know about`](https://github.com/Zoto1/TDTT-miniprj/commit/4a5e6556bd3168113e7f4366c909f005538fa5a0), [`8436fd0 - add contact section`](https://github.com/Zoto1/TDTT-miniprj/commit/8436fd0cedd7aaa4c456048b7987f47f6593d89b), [`b7557e5 - effect for first section`](https://github.com/Zoto1/TDTT-miniprj/commit/b7557e537eaf63f450111db1d61fac4a33063c4b), [`2d1fb02 - add effect for facts section`](https://github.com/Zoto1/TDTT-miniprj/commit/2d1fb024ff888ca859c4f9f2f1a792264018ed0d), [`02e9ead - update file in correct place`](https://github.com/Zoto1/TDTT-miniprj/commit/02e9eaded0d86ba692e2398a95f591e45100e2ea)
+- File HTML: [`members/thu-le.html`](https://github.com/Zoto1/TDTT-miniprj/blob/feature/page-thu-le/members/thu-le.html)
+- File CSS: [`assets/thu-le.css`](https://github.com/Zoto1/TDTT-miniprj/blob/feature/page-thu-le/assets/thu-le.css)
+- Merge conflict branch: [`merge-conflict-situation`](https://github.com/Zoto1/TDTT-miniprj/tree/merge-conflict-situation)
+- Commit conflict: [`547191d - student A (Thu-Anh): update tittle in index.html`](https://github.com/Zoto1/TDTT-miniprj/commit/547191d8e48104601907e77925c4244d349b5527), [`09a7cd9 - Student B (Thu Le): update title in index.html`](https://github.com/Zoto1/TDTT-miniprj/commit/09a7cd9ae1bb8ac157d43c6b942f44ff309bebcd)
+- Commit resolve: [`9c1e099 - accept both change to solve conflict`](https://github.com/Zoto1/TDTT-miniprj/commit/9c1e09993bcfd4d6489e06a7dad5653ef1205a78)
+- Hướng dẫn kịch bản: `docs/MERGE-CONFLICT-GUIDE.md` trên branch `merge-conflict-situation`
