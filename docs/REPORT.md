@@ -13,7 +13,7 @@ Nhóm 1 xây dựng một website tĩnh giới thiệu nhóm và sáu thành vi�
 | --- | --- | --- | --- |
 | Sand (Harvey Huynh) | Xây dựng trang cá nhân | Đã xây dựng trang portfolio Sand và thêm ảnh đại diện trên feature branch | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-sand), [Commit 42737b7](https://github.com/Zoto1/TDTT-miniprj/commit/42737b77c13c3f1df3751e0d742aa83000910f7a) |
 | Thư Anh (Thư Nguyễn trên trang chủ) | Xây dựng trang cá nhân và thực hành xung đột Git | Xây dựng hồ sơ cá nhân, thêm ảnh tương tác cho phần sở thích và đưa thay đổi tiêu đề trang chủ lên nhánh thực hành | `17e1086`, `99e84ff`, `e75a878`, `547191d` |
-| Thư Lê | Xây dựng trang cá nhân và xử lý xung đột Git | Xây dựng trang giới thiệu có hình ảnh, thêm phần liên hệ và hiệu ứng khi cuộn, sau đó hợp nhất hai phiên bản tiêu đề trên nhánh thực hành | `cb1c21c`, `455bbb4`, `fd8ffd7`, `9c1e099` |
+| Thư Lê | Thực hành xử lý xung đột Git | Sửa tiêu đề trang chủ và hợp nhất hai phiên bản tiêu đề trên nhánh thực hành | `09a7cd9`, `9c1e099` |
 
 > Các thành viên khác bổ sung hàng đóng góp của mình vào bảng trên.
 
@@ -43,17 +43,30 @@ Trang Sand hiển thị nội dung portfolio cá nhân, hoạt động trên mà
 
 ### 3.2. Trang cá nhân của Thư Anh
 
-Thư Anh xây dựng `members/thu-anh.html` trên nhánh `feature/page-thu-anh`. Trang gồm phần giới thiệu bản thân, sở thích cá nhân, mục tiêu học tập và liên hệ. Phần sở thích có ảnh xem trước tương tác và được tinh chỉnh để khung ảnh phù hợp với hình dáng từng ảnh. CSS điều chỉnh bố cục theo chiều rộng màn hình. Trang chủ nhóm đặt liên kết đến hồ sơ này dưới tên Thư Nguyễn. Các phiên bản có nội dung của hồ sơ được lưu trên nhánh cá nhân.
+Trang cá nhân giới thiệu Thư Anh, sinh viên năm hai ngành Công nghệ thông tin tại Trường Đại học Khoa học Tự nhiên. Hình minh họa chú cáo xuất hiện ở phần mở đầu, bên cạnh lời giới thiệu về sở thích khám phá điều mới và lắng nghe những góc nhìn khác nhau. Trên trang chủ nhóm, hồ sơ được liên kết dưới tên **Thư Nguyễn**.
 
-Minh chứng gồm các commit `17e1086` (tạo hồ sơ), `99e84ff` (hoàn thiện hồ sơ và thêm ảnh tương tác) và `e75a878` (chỉnh khung ảnh xem trước).
+**Công việc đã thực hiện**
 
-### 3.3. Trang cá nhân của Thư Lê
+- **Tám sở thích.** Các thẻ trải dài từ đọc sách, xem phim và nghe nhạc đến AI và công nghệ. Khi rê chuột lên một thẻ, ảnh minh họa của sở thích đó hiện ra.
+- **Mục tiêu học tập và hành trình phát triển.** Thư Anh chia sẻ mong muốn mở rộng hiểu biết và tiến bộ từng ngày theo nhịp riêng. Phần “Little by little, day by day” trình bày bốn định hướng qua các thẻ có hình cây minh họa.
+- **Liên hệ.** Các nút có biểu tượng dẫn đến Facebook và Instagram hoặc mở thông tin điện thoại ngay trên trang.
 
-Thư Lê xây dựng [trang cá nhân](../members/thu-le.html) gồm phần mở đầu, mục “10 things you need to know about me” và thông tin liên hệ. Trang dùng [CSS riêng](../assets/thu-le.css), ảnh và biểu tượng trong `TLimages/` cùng phông chữ lưu trong `fonts/`. Phần mở đầu có hiệu ứng xuất hiện. Các thẻ giới thiệu hiện dần khi người xem cuộn đến, thông qua JavaScript và `IntersectionObserver`.
+**Kết quả**
 
-Minh chứng gồm các commit `cb1c21c` (bổ sung mục giới thiệu và tài nguyên hình ảnh), `c3e9311` (bổ sung tài nguyên phông chữ và định dạng phần liên hệ), `455bbb4` (hoàn thiện hiệu ứng khi cuộn) và `fd8ffd7` (đưa HTML và CSS vào thư mục tương ứng).
+Thư Anh dùng CSS để bố cục tự điều chỉnh theo chiều rộng màn hình và tinh chỉnh khung xem trước theo hình dáng của từng ảnh. Phiên bản đầy đủ của hồ sơ nằm trên nhánh `feature/page-thu-anh`.
 
-### 3.4. Thực hành xử lý xung đột Git của Thư Anh và Thư Lê
+**Minh chứng**
+
+- [Nhánh `feature/page-thu-anh`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-anh)
+- [Tệp `members/thu-anh.html`](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thu-anh.html)
+- Thư mục `members/thuanh_images/` chứa 13 tệp PNG, gồm hình chú cáo, tám ảnh sở thích, hình cây và ba biểu tượng liên hệ. [Xem thư mục ảnh trên GitHub](https://github.com/Zoto1/TDTT-miniprj/tree/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images)
+- Một số tệp ảnh tiêu biểu được sử dụng trực tiếp trong trang. [Hình chú cáo ở phần giới thiệu](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images/fox.png), [ảnh xem trước của sở thích đọc sách](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images/book.png), [hình cây ở phần hành trình phát triển](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images/tree.png)
+- Trang chủ nhóm liên kết đến hồ sơ Thư Anh từ thẻ thành viên Thư Nguyễn. [Xem đoạn mã liên kết trong `index.html`](https://github.com/Zoto1/TDTT-miniprj/blob/d8d43e3/index.html#L71-L79)
+- [Commit `17e1086` tạo trang cá nhân](https://github.com/Zoto1/TDTT-miniprj/commit/17e10865b48ebb18a5cc7d599e53b705812c3ea8)
+- [Commit `99e84ff` hoàn thiện hồ sơ và thêm ảnh tương tác](https://github.com/Zoto1/TDTT-miniprj/commit/99e84ffa3b585e1967546beaa4f91f16fa033f98)
+- [Commit `e75a878` tinh chỉnh bố cục ảnh xem trước](https://github.com/Zoto1/TDTT-miniprj/commit/e75a878ba3213ce3f29dd142cda4b691d824076a)
+
+### 3.3. Thực hành xử lý xung đột Git của Thư Anh và Thư Lê
 
 Hai thành viên thực hành trên nhánh `merge-conflict-situation`. Commit `5639944` của Thư Lê cập nhật README ở giai đoạn chuẩn bị. Tình huống xung đột xảy ra khi cả hai sửa cùng dòng tiêu đề chính trong `index.html`.
 
@@ -63,3 +76,9 @@ Hai thành viên thực hành trên nhánh `merge-conflict-situation`. Commit `5
 4. Commit hợp nhất `9c1e099` nối hai commit `09a7cd9` và `547191d` và đã có trên nhánh thực hành của remote. Git ghi lại cả hai dòng tiêu đề trong `index.html`. [Ảnh lịch sử Git](images/commits/thu-le4.png), [ảnh commit của Thư Lê](images/git_history/commit_thule.png), [ảnh diff sau khi hợp nhất](images/git_history/commit.png).
 
 Lần thực hành cho thấy Git từ chối lượt đẩy khi remote có commit mà nhánh cục bộ chưa tích hợp. Xung đột nội dung xuất hiện ở bước hợp nhất vì cả hai thay đổi chồng lên cùng một dòng. Kết quả minh họa cách giữ cả hai thay đổi, đồng thời để lại hai thẻ `<h1>` dùng chung `id="site-title"`. Nếu dùng kết quả này cho trang chủ chính thức, có thể gộp nội dung vào một tiêu đề để bảo đảm ID duy nhất.
+
+**Minh chứng trên GitHub**
+
+- [Nhánh thực hành `merge-conflict-situation`](https://github.com/Zoto1/TDTT-miniprj/tree/merge-conflict-situation) và [lịch sử commit của nhánh](https://github.com/Zoto1/TDTT-miniprj/commits/merge-conflict-situation/).
+- Hai thay đổi ở cùng dòng tiêu đề. [Commit `547191d` của Thư Anh](https://github.com/Zoto1/TDTT-miniprj/commit/547191d8e48104601907e77925c4244d349b5527), [commit `09a7cd9` của Thư Lê](https://github.com/Zoto1/TDTT-miniprj/commit/09a7cd9ae1bb8ac157d43c6b942f44ff309bebcd).
+- Kết quả hợp nhất hai thay đổi. [Commit `9c1e099`](https://github.com/Zoto1/TDTT-miniprj/commit/9c1e09993bcfd4d6489e06a7dad5653ef1205a78), [tệp `index.html` sau hợp nhất](https://github.com/Zoto1/TDTT-miniprj/blob/9c1e09993bcfd4d6489e06a7dad5653ef1205a78/index.html#L31-L39).
