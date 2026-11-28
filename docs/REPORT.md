@@ -92,3 +92,12 @@ Trang Thư Lê hiển thị đúng bố cục thiết kế trên desktop và mob
 - Commit conflict: [`547191d - student A (Thu-Anh): update tittle in index.html`](https://github.com/Zoto1/TDTT-miniprj/commit/547191d8e48104601907e77925c4244d349b5527), [`09a7cd9 - Student B (Thu Le): update title in index.html`](https://github.com/Zoto1/TDTT-miniprj/commit/09a7cd9ae1bb8ac157d43c6b942f44ff309bebcd)
 - Commit resolve: [`9c1e099 - accept both change to solve conflict`](https://github.com/Zoto1/TDTT-miniprj/commit/9c1e09993bcfd4d6489e06a7dad5653ef1205a78)
 - Hướng dẫn kịch bản: `docs/MERGE-CONFLICT-GUIDE.md` trên branch `merge-conflict-situation`
+
+### 3.4. Hoàn tác liên kết Home trên trang Thiện
+
+Thiện đổi liên kết Home trong `members/thien.html` từ `../index.html` sang `../index-typo.html`. Thay đổi được đưa vào `main` qua [PR #15](https://github.com/Zoto1/TDTT-miniprj/pull/15).
+
+Sand chạy `git revert --no-edit a26a042` trên nhánh `fix/revert-navigation`. Diff của commit hoàn tác xác nhận liên kết Home đã trở lại `../index.html` trên nhánh này.
+
+- [Commit tạo liên kết sai `a26a042`](https://github.com/Zoto1/TDTT-miniprj/commit/a26a042265c754bd95d11f6cbdd025e804489850)
+- [Commit hoàn tác `86f43a4`](https://github.com/Zoto1/TDTT-miniprj/commit/86f43a44c62340f254f2f000711da01abf63e508)
