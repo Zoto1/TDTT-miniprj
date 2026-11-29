@@ -15,6 +15,7 @@ Nhóm 1 xây dựng một website tĩnh giới thiệu nhóm và sáu thành vi�
 | Huy Khánh (`@DrakyNeUwU`) | Xây dựng trang chủ `index.html`, điều hướng chung và trang cá nhân `members/khanh.html` | Hoàn thiện trang chủ Nhóm 1 (kèm dark/light theme, ảnh nhóm, thẻ 6 thành viên, phần đồ án chung) và trang portfolio cá nhân tích hợp CV cùng hiệu ứng chuyển cảnh mượt | [PR #5](https://github.com/Zoto1/TDTT-miniprj/pull/5), [PR #6](https://github.com/Zoto1/TDTT-miniprj/pull/6), [Commit bd8907b](https://github.com/Zoto1/TDTT-miniprj/commit/bd8907b9cd05af73a67c489e40bba2397d93c699), [Commit 88e987e](https://github.com/Zoto1/TDTT-miniprj/commit/88e987e1bc2a4c2fe7caeda9b2d15b95693f46fb) |
 | Thư Lê | Task 2, Task 3, Task 4 — Trang portfolio và merge conflict | Dựng trang portfolio theo Figma (hero, 10 things, Contact), tách CSS/assets, thêm hiệu ứng; cùng Thư Anh tạo và resolve conflict trên tiêu đề `index.html` | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-le), [Commit 02e9ead](https://github.com/Zoto1/TDTT-miniprj/commit/02e9eaded0d86ba692e2398a95f591e45100e2ea), [Conflict branch](https://github.com/Zoto1/TDTT-miniprj/tree/merge-conflict-situation), [Resolve 9c1e099](https://github.com/Zoto1/TDTT-miniprj/commit/9c1e09993bcfd4d6489e06a7dad5653ef1205a78) |
 | Nguyễn Hiếu Thiện (25127504) | Xây dựng trang cá nhân và thực hành Git Revert | Hoàn thành trang portfolio, thiết kế responsive, tích hợp Dark/Light Mode, thực hiện Pull Request và tạo commit lỗi cho Task 5 | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thien), [PR #14](https://github.com/Zoto1/TDTT-miniprj/pull/14), [Commit a26a042](https://github.com/Zoto1/TDTT-miniprj/commit/a26a042) |
+| Nguyễn Minh Nhật (Zt, `@Zoto1`) | Task 1, Task 2, Task 3 — Khởi tạo repository, trang cá nhân và review PR | Khởi tạo cấu trúc thư mục dự án, xây dựng trang portfolio `members/zt.html` (HTML/CSS thuần), thiết kế lại giao diện trên branch riêng và review các PR #5, #7, #8 | [PR #4](https://github.com/Zoto1/TDTT-miniprj/pull/4), [Commit c5a1d28](https://github.com/Zoto1/TDTT-miniprj/commit/c5a1d28cfc2c0f7762e15a3e2248a9a821836eb2), [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/zt-editor-porfolio) |
 
 > Các thành viên khác bổ sung hàng đóng góp của mình vào bảng trên.
 
@@ -172,3 +173,40 @@ Hoàn thành trang portfolio cá nhân với nội dung tiếng Anh, giao diện
 **Hình 6. Giao diện Light Mode**
 
 ![Giao diện Light Mode](images/thien-light-mode.png)
+
+
+### 3.5. Trang portfolio cá nhân của Nguyễn Minh Nhật (Zt)
+
+- **Họ và tên:** Nguyễn Minh Nhật
+- **GitHub:** Zoto1
+
+**Công việc đã thực hiện**
+
+- Khởi tạo cấu trúc thư mục ban đầu của dự án (`Init Tree folder`).
+- Tạo và làm việc trên branch `feature/page-zt`.
+- Xây dựng trang cá nhân tại `members/zt.html` bằng HTML và CSS thuần: giới thiệu bản thân, lĩnh vực quan tâm, đồ án Travel Assistant và liên kết mạng xã hội.
+- Thêm gạch chân khi rê chuột hoặc focus bàn phím vào các liên kết điều hướng.
+- Mở Pull Request #4 để đưa trang vào `main`.
+- Review và để lại nhận xét ở PR #5 (trang chủ), PR #7 (trang Sand) và PR #8 (báo cáo của Sand).
+- Tạo branch `zt-editor-porfolio` để thiết kế lại giao diện trang cá nhân: chuyển theme sáng/tối có hiệu ứng, tự lưu lựa chọn, font lưu sẵn trong `fonts/` và một hiệu ứng tương tác nhỏ.
+- Viết `README.md` (có hướng dẫn chạy) và `CHANGELOG.md` cho nhóm.
+
+**Lịch sử commit**
+
+| Commit | Nội dung |
+| --- | --- |
+| [`e24dc6d`](https://github.com/Zoto1/TDTT-miniprj/commit/e24dc6d014b5465da8f42a290750287e6795cb8d) | Init Tree folder |
+| [`c5a1d28`](https://github.com/Zoto1/TDTT-miniprj/commit/c5a1d28cfc2c0f7762e15a3e2248a9a821836eb2) | Add Zt introduction |
+| [`785f52c`](https://github.com/Zoto1/TDTT-miniprj/commit/785f52c31ff7904892c57641941b845cbf1cb57c) | Preserve shared project files |
+| [`81479f3`](https://github.com/Zoto1/TDTT-miniprj/commit/81479f3) | Edit zoto porfolito (branch `zt-editor-porfolio`) |
+
+**Kết quả**
+
+Trang `members/zt.html` đã được merge vào `main` qua PR #4. Bản thiết kế lại nằm trên branch `zt-editor-porfolio` và chưa được merge vào `main` tại thời điểm viết báo cáo.
+
+**Minh chứng**
+
+- Feature branch: [`feature/page-zt`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-zt)
+- Pull Request: [PR #4 — Add HCMUS student portfolio](https://github.com/Zoto1/TDTT-miniprj/pull/4)
+- Nhận xét review: [PR #5](https://github.com/Zoto1/TDTT-miniprj/pull/5#issuecomment-7235781166), [PR #7](https://github.com/Zoto1/TDTT-miniprj/pull/7#issuecomment-7235764618), [PR #8](https://github.com/Zoto1/TDTT-miniprj/pull/8#issuecomment-7235803051)
+- Branch thiết kế lại: [`zt-editor-porfolio`](https://github.com/Zoto1/TDTT-miniprj/tree/zt-editor-porfolio)
