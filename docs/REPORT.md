@@ -12,7 +12,7 @@ Nhóm 1 xây dựng một website tĩnh giới thiệu nhóm và sáu thành vi�
 | Thành viên | Nhiệm vụ | Đóng góp hiện tại | Minh chứng |
 | --- | --- | --- | --- |
 | Sand (Harvey Huynh) | Task 2, Task 3 — Xây dựng trang cá nhân | Đã xây dựng trang portfolio Sand và thêm ảnh đại diện trên feature branch | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-sand), [Commit 42737b7](https://github.com/Zoto1/TDTT-miniprj/commit/42737b77c13c3f1df3751e0d742aa83000910f7a) |
-| Huy Khánh (`@DrakyNeUwU`) | Xây dựng trang chủ `index.html`, điều hướng chung và trang cá nhân `members/khanh.html` | Hoàn thiện trang chủ Nhóm 1 (kèm dark/light theme, ảnh nhóm, thẻ 6 thành viên, phần đồ án chung) và trang portfolio cá nhân tích hợp CV cùng hiệu ứng chuyển cảnh mượt | [PR #5](https://github.com/Zoto1/TDTT-miniprj/pull/5), [PR #6](https://github.com/Zoto1/TDTT-miniprj/pull/6), [Commit bd8907b](https://github.com/Zoto1/TDTT-miniprj/commit/bd8907b9cd05af73a67c489e40bba2397d93c699), [Commit 88e987e](https://github.com/Zoto1/TDTT-miniprj/commit/88e987e1bc2a4c2fe7caeda9b2d15b95693f46fb) |
+| Nguyễn Huy Khánh (`@DrakyNeUwU`) | Task 1, Task 2, Task 3, Task 7 — Trang chủ `index.html`, trang cá nhân `members/khanh.html`, review/merge PR và báo cáo | Hoàn thiện trang chủ Nhóm 1 (dark/light theme, ảnh nhóm, thẻ 6 thành viên, phần đồ án chung), xây dựng trang portfolio cá nhân tích hợp CV PDF cùng hiệu ứng chuyển cảnh mượt, review và merge các PR #19, #20, #21, bổ sung ảnh minh chứng vào `docs/images/` | [PR #5](https://github.com/Zoto1/TDTT-miniprj/pull/5), [PR #6](https://github.com/Zoto1/TDTT-miniprj/pull/6), [PR #9](https://github.com/Zoto1/TDTT-miniprj/pull/9), [PR #10](https://github.com/Zoto1/TDTT-miniprj/pull/10), [Review PR #21](https://github.com/Zoto1/TDTT-miniprj/pull/21), [Commit bd8907b](https://github.com/Zoto1/TDTT-miniprj/commit/bd8907b9cd05af73a67c489e40bba2397d93c699), [Commit 88e987e](https://github.com/Zoto1/TDTT-miniprj/commit/88e987e1bc2a4c2fe7caeda9b2d15b95693f46fb) |
 | Thư Lê | Task 2, Task 3, Task 4 — Trang portfolio và merge conflict | Dựng trang portfolio theo Figma (hero, 10 things, Contact), tách CSS/assets, thêm hiệu ứng; cùng Thư Anh tạo và resolve conflict trên tiêu đề `index.html` | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-le), [Commit 02e9ead](https://github.com/Zoto1/TDTT-miniprj/commit/02e9eaded0d86ba692e2398a95f591e45100e2ea), [Conflict branch](https://github.com/Zoto1/TDTT-miniprj/tree/merge-conflict-situation), [Resolve 9c1e099](https://github.com/Zoto1/TDTT-miniprj/commit/9c1e09993bcfd4d6489e06a7dad5653ef1205a78) |
 | Nguyễn Hiếu Thiện (25127504) | Xây dựng trang cá nhân và thực hành Git Revert | Hoàn thành trang portfolio, thiết kế responsive, tích hợp Dark/Light Mode, thực hiện Pull Request và tạo commit lỗi cho Task 5 | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thien), [PR #14](https://github.com/Zoto1/TDTT-miniprj/pull/14), [Commit a26a042](https://github.com/Zoto1/TDTT-miniprj/commit/a26a042) |
 | Nguyễn Minh Nhật (25127446, `@Zoto1`) | Task 1, Task 2, Task 3 — Khởi tạo repository, trang cá nhân và review PR | Khởi tạo cấu trúc thư mục dự án, xây dựng trang portfolio `members/zt.html` (HTML/CSS thuần), thiết kế lại giao diện trên branch riêng và review các PR #5, #7, #8 | [PR #4](https://github.com/Zoto1/TDTT-miniprj/pull/4), [Commit c5a1d28](https://github.com/Zoto1/TDTT-miniprj/commit/c5a1d28cfc2c0f7762e15a3e2248a9a821836eb2), [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/zt-editor-porfolio) |
@@ -94,7 +94,10 @@ Lần thực hành cho thấy Git từ chối lượt đẩy khi remote có comm
 - [Nhánh thực hành `merge-conflict-situation`](https://github.com/Zoto1/TDTT-miniprj/tree/merge-conflict-situation) và [lịch sử commit của nhánh](https://github.com/Zoto1/TDTT-miniprj/commits/merge-conflict-situation/).
 - Hai thay đổi ở cùng dòng tiêu đề. [Commit `547191d` của Thư Anh](https://github.com/Zoto1/TDTT-miniprj/commit/547191d8e48104601907e77925c4244d349b5527), [commit `09a7cd9` của Thư Lê](https://github.com/Zoto1/TDTT-miniprj/commit/09a7cd9ae1bb8ac157d43c6b942f44ff309bebcd).
 - Kết quả hợp nhất hai thay đổi. [Commit `9c1e099`](https://github.com/Zoto1/TDTT-miniprj/commit/9c1e09993bcfd4d6489e06a7dad5653ef1205a78), [tệp `index.html` sau hợp nhất](https://github.com/Zoto1/TDTT-miniprj/blob/9c1e09993bcfd4d6489e06a7dad5653ef1205a78/index.html#L31-L39).
-### 3.2. Trang chủ nhóm và trang portfolio cá nhân của Huy Khánh
+### 3.2. Trang chủ nhóm và trang portfolio cá nhân của Nguyễn Huy Khánh
+
+- **Họ và tên:** Nguyễn Huy Khánh
+- **GitHub:** `@DrakyNeUwU`
 
 **Công việc đã thực hiện**
 
@@ -102,24 +105,87 @@ Lần thực hành cho thấy Git từ chối lượt đẩy khi remote có comm
 - Thiết kế phần mở đầu với ảnh họp nhóm thật, lưới 6 thẻ thành viên liên kết trực tiếp đến 6 trang trong `members/`, phần câu chuyện nhóm (3 bước phát triển) và phần giới thiệu đồ án chung *Trợ lý lập kế hoạch du lịch ảo (Travel Planning Virtual Assistant)*.
 - Xây dựng trang cá nhân tại `members/khanh.html` cùng `assets/khanh.css`, `assets/khanh.js` thuần HTML/CSS/Vanilla JS: bố cục sidebar trái cố định (chuyển thành topbar/drawer gọn trên điện thoại), tích hợp CV PDF tại `assets/docs/CV_NguyenHuyKhanh.pdf`, giới thiệu dự án nhóm, kỹ năng theo 3 nhóm, thông tin liên hệ và thanh điều hướng giữa 6 thành viên.
 - Bổ sung hiệu ứng chuyển cảnh Fixed Stage kết hợp `clip-path` mượt theo cuộn chuột trên desktop (`>= 960px`), tự động trả về luồng cuộn bình thường trên thiết bị di động và chế độ giảm chuyển động (`prefers-reduced-motion`).
-- Thực hiện tách nhánh riêng cho từng phần việc (`feature/homepage-nav-review`, `feature/page-khanh-review`, `docs/report-khanh-contribution`) và gửi Pull Request vào `main`.
+- Thực hiện tách nhánh riêng cho từng phần việc (`feature/homepage-nav-review`, `feature/page-khanh-review`, `docs/report-khanh-contribution`, `docs/images-khanh`) và gửi Pull Request vào `main`.
+- Tham gia Task 3 (Review & Merge Pull Requests): để lại nhận xét review và merge các Pull Request [#19](https://github.com/Zoto1/TDTT-miniprj/pull/19#issuecomment-7251323345), [#20](https://github.com/Zoto1/TDTT-miniprj/pull/20#issuecomment-7251319776) và [#21](https://github.com/Zoto1/TDTT-miniprj/pull/21) của thành viên Nguyễn Minh Nhật (`@Zoto1`).
+
+**Lịch sử commit tiêu biểu**
+
+| Commit | Nội dung |
+| --- | --- |
+| [`eb4fd61`](https://github.com/Zoto1/TDTT-miniprj/commit/eb4fd61) | Use real group Discord call screenshot as homepage hero cover |
+| [`bbc037a`](https://github.com/Zoto1/TDTT-miniprj/commit/bbc037a) | Refine homepage hero clarity, readable member cards, team story timeline, and project showcase |
+| [`bd8907b`](https://github.com/Zoto1/TDTT-miniprj/commit/bd8907b9cd05af73a67c489e40bba2397d93c699) | Keep mobile homepage header nav on single row with anchored theme toggle |
+| [`b2aa106`](https://github.com/Zoto1/TDTT-miniprj/commit/b2aa106) | Remove Hero top-right CTA and add Fixed Stage scrubbed clip-path scroll transitions |
+| [`88e987e`](https://github.com/Zoto1/TDTT-miniprj/commit/88e987e1bc2a4c2fe7caeda9b2d15b95693f46fb) | Focus course version of khanh.html on Group 1 project and concise About section |
+| [`c52752f`](https://github.com/Zoto1/TDTT-miniprj/commit/c52752f) | docs: Add Khanh contributions and evidence to docs/REPORT.md |
+| [`462ee0d`](https://github.com/Zoto1/TDTT-miniprj/commit/462ee0d) | docs: Replace khanh-portfolio.png with full-page 1440x4475 screenshot |
 
 **Kết quả**
 
 - Trang chủ `index.html` đã được merge vào `main` qua PR #5, hiển thị đầy đủ 6 thành viên, hỗ trợ giao diện sáng/tối và hiển thị gọn trên cả desktop (`1440px`) lẫn mobile (`390px`).
-- Trang cá nhân `members/khanh.html` (PR #6) hoạt động ổn định, không lỗi console, liên kết chéo đầy đủ về trang chủ và các thành viên khác trong nhóm.
+- Trang cá nhân `members/khanh.html` đã được review và merge vào `main` qua PR #6, hoạt động ổn định, không lỗi console, liên kết chéo đầy đủ về trang chủ và các thành viên khác trong nhóm.
 
 **Minh chứng**
 
-- Feature branches: [`feature/homepage-nav-review`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/homepage-nav-review), [`feature/page-khanh-review`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-khanh-review)
-- Pull Requests: [PR #5 (Merged — Trang chủ & CSS dùng chung)](https://github.com/Zoto1/TDTT-miniprj/pull/5), [PR #6 (Open — Trang cá nhân Huy Khánh)](https://github.com/Zoto1/TDTT-miniprj/pull/6)
-- Commits tiêu biểu:
-  - [`eb4fd61 - Use real group Discord call screenshot as homepage hero cover`](https://github.com/Zoto1/TDTT-miniprj/commit/eb4fd61)
-  - [`bbc037a - Refine homepage hero clarity, readable member cards, team story timeline, and project showcase`](https://github.com/Zoto1/TDTT-miniprj/commit/bbc037a)
-  - [`bd8907b - Keep mobile homepage header nav on single row with anchored theme toggle`](https://github.com/Zoto1/TDTT-miniprj/commit/bd8907b9cd05af73a67c489e40bba2397d93c699)
-  - [`b2aa106 - Remove Hero top-right CTA and add Fixed Stage scrubbed clip-path scroll transitions`](https://github.com/Zoto1/TDTT-miniprj/commit/b2aa106)
-  - [`88e987e - Focus course version of khanh.html on Group 1 project and concise About section`](https://github.com/Zoto1/TDTT-miniprj/commit/88e987e1bc2a4c2fe7caeda9b2d15b95693f46fb)
-- File chính: [`index.html`](https://github.com/Zoto1/TDTT-miniprj/blob/main/index.html), [`assets/style.css`](https://github.com/Zoto1/TDTT-miniprj/blob/main/assets/style.css), [`members/khanh.html`](https://github.com/Zoto1/TDTT-miniprj/blob/feature/page-khanh-review/members/khanh.html)
+- Feature & Docs branches: [`feature/homepage-nav-review`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/homepage-nav-review), [`feature/page-khanh-review`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-khanh-review), [`docs/report-khanh-contribution`](https://github.com/Zoto1/TDTT-miniprj/tree/docs/report-khanh-contribution), [`docs/images-khanh`](https://github.com/Zoto1/TDTT-miniprj/tree/docs/images-khanh)
+- Pull Requests đã tạo và được merge:
+  - [PR #5 (Merged — Trang chủ & CSS dùng chung)](https://github.com/Zoto1/TDTT-miniprj/pull/5)
+  - [PR #6 (Merged — Trang cá nhân Huy Khánh)](https://github.com/Zoto1/TDTT-miniprj/pull/6)
+  - [PR #9 (Merged — Đóng góp báo cáo của Huy Khánh)](https://github.com/Zoto1/TDTT-miniprj/pull/9)
+  - [PR #10 (Merged — Ảnh minh chứng trang chủ và portfolio Khánh)](https://github.com/Zoto1/TDTT-miniprj/pull/10)
+- Nhận xét review & merge PR (Task 3):
+  - [Review trên PR #21 (Redesign Zt portfolio page)](https://github.com/Zoto1/TDTT-miniprj/pull/21)
+  - [Nhận xét & merge PR #19 (Add Zt contributions to report)](https://github.com/Zoto1/TDTT-miniprj/pull/19#issuecomment-7251323345)
+  - [Nhận xét trên PR #20 (Add README and CHANGELOG)](https://github.com/Zoto1/TDTT-miniprj/pull/20#issuecomment-7251319776)
+- File chính: [`index.html`](https://github.com/Zoto1/TDTT-miniprj/blob/main/index.html), [`assets/style.css`](https://github.com/Zoto1/TDTT-miniprj/blob/main/assets/style.css), [`members/khanh.html`](https://github.com/Zoto1/TDTT-miniprj/blob/main/members/khanh.html), [`assets/khanh.css`](https://github.com/Zoto1/TDTT-miniprj/blob/main/assets/khanh.css), [`assets/khanh.js`](https://github.com/Zoto1/TDTT-miniprj/blob/main/assets/khanh.js)
+
+#### Hình ảnh minh chứng
+
+**Hình 1. Giao diện trang chủ Nhóm 1 (`index.html`)**
+
+![Giao diện trang chủ Nhóm 1](images/khanh-homepage.png)
+
+**Hình 2. Giao diện trang portfolio cá nhân Nguyễn Huy Khánh (`members/khanh.html`)**
+
+![Giao diện trang portfolio cá nhân Nguyễn Huy Khánh](images/khanh-portfolio.png)
+
+#### Kết quả lệnh Git
+
+**Commit của Huy Khánh trên `main`:** `git log origin/main --author="DrakyNeUwU" --no-merges --format='%h %ad %an %s' --date=short -n 10`
+
+```text
+462ee0d 2026-11-28 DrakyNeUwU docs: Replace khanh-portfolio.png with full-page 1440x4475 screenshot
+4592f80 2026-11-28 DrakyNeUwU docs: Add homepage and Khanh portfolio screenshots to docs/images/
+c52752f 2026-11-28 DrakyNeUwU docs: Add Khanh contributions and evidence to docs/REPORT.md
+88e987e 2026-11-28 DrakyNeUwU Focus course version of khanh.html on Group 1 project and concise About section
+d23ef86 2026-11-28 DrakyNeUwU Keep bouncing down arrow through penultimate section and link Project_Travel_VA in contact
+a883b6b 2026-11-28 DrakyNeUwU Replace Hero bottom CTA with continuously bouncing downward arrow
+6d3445d 2026-11-28 DrakyNeUwU Keep incoming morph layer opaque to prevent text bleed-through
+b2aa106 2026-11-28 DrakyNeUwU Remove Hero top-right CTA and add Fixed Stage scrubbed clip-path scroll transitions
+aa974ed 2026-11-28 DrakyNeUwU Add inline SVG favicon to eliminate 404 console warning
+3e3a931 2026-11-28 DrakyNeUwU Update hero to HCMUS Student, add controlled section transitions and back-to-top button
+```
+
+**Branch của Huy Khánh trên remote:** `git branch -r | grep -E "khanh|homepage"`
+
+```text
+  origin/docs/images-khanh
+  origin/docs/report-khanh
+  origin/docs/report-khanh-contribution
+  origin/feature/homepage-nav
+  origin/feature/homepage-nav-review
+  origin/feature/page-khanh
+  origin/feature/page-khanh-review
+```
+
+**Trạng thái PR #5, #6 và hoạt động review/merge PR #19, #21:**
+
+```text
+#5  feat: Trang chủ Nhóm 1 (index.html), CSS dùng chung và ảnh UI đồ án | MERGED | feature/homepage-nav-review -> main | merged 2026-11-28T07:12:13Z
+#6  feat: Trang cá nhân của Khánh (members/khanh.html)                 | MERGED | feature/page-khanh-review -> main   | merged 2026-11-29T05:23:34Z
+#19 Add Zt contributions and evidence to project report                | MERGED by DrakyNeUwU (2026-11-29T05:33:32Z) | comment: "đã hoàn thành yêu cầu thêm các report vào file"
+#21 Redesign Zt portfolio page with light/dark theme                   | MERGED by DrakyNeUwU (2026-11-29T05:31:57Z) | review: "chỉnh 2 viền cho dễ chịu con mắt ok á"
+```
 
 ### 3.3. Trang portfolio cá nhân của Thư Lê
 
