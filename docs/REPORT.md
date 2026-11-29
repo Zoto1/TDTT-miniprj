@@ -46,38 +46,41 @@ Trang Sand hiển thị nội dung portfolio cá nhân, hoạt động trên mà
 
 ### 3.2. Trang cá nhân của Thư Anh
 
-Trang cá nhân giới thiệu Thư Anh, sinh viên năm hai ngành Công nghệ thông tin tại Trường Đại học Khoa học Tự nhiên. Nội dung đi từ phần giới thiệu với hình minh họa chú cáo đến tám sở thích, mục tiêu học tập, hành trình phát triển và thông tin liên hệ.
+Trang cá nhân giới thiệu Thư Anh, sinh viên năm hai ngành Công nghệ thông tin tại Trường Đại học Khoa học Tự nhiên. Người xem có thể mở hồ sơ từ thẻ **Thư Nguyễn** trên trang chủ nhóm.
 
-**Công việc đã thực hiện**
+**Nội dung trang**
 
-- Tạo `members/thu-anh.html` trên nhánh `feature/page-thu-anh`. Xây dựng các phần nội dung bằng HTML và định dạng giao diện bằng CSS trong cùng tệp.
-- Dựng tám thẻ sở thích bằng CSS Grid. Lưới chuyển từ bốn cột xuống hai hoặc một cột tùy chiều rộng màn hình.
-- Thêm ảnh xem trước khi rê chuột trên thiết bị hỗ trợ thao tác này. Điều chỉnh khung theo hình dạng của từng ảnh, chẳng hạn dùng khung tròn cho ảnh chiêm tinh.
-- Gom 13 tệp PNG vào `members/thuanh_images/`, gồm hình chú cáo, hình cây, tám ảnh sở thích và ba biểu tượng liên hệ. Cập nhật đường dẫn tương đối trong HTML để tải các ảnh từ thư mục này.
-- Dùng các thẻ có hình cây để trình bày bốn định hướng phát triển trong mục “Little by little, day by day”.
-- Thêm liên kết Facebook, Instagram và nút đóng mở thông tin điện thoại. JavaScript cập nhật `aria-expanded` theo trạng thái của nút.
+| Phần | Nội dung và tương tác |
+| --- | --- |
+| Giới thiệu | Chia sẻ niềm yêu thích khám phá điều mới và lắng nghe những góc nhìn khác nhau, kèm hình minh họa chú cáo. |
+| Sở thích | Tám thẻ, từ đọc sách, xem phim và nghe nhạc đến AI và công nghệ. Ảnh minh họa hiện khi rê chuột lên từng thẻ. |
+| Mục tiêu học tập | Chia sẻ mong muốn mở rộng hiểu biết và tiến bộ từng ngày theo nhịp riêng. |
+| Hành trình phát triển | Mục “Little by little, day by day” trình bày bốn định hướng cá nhân bằng các thẻ có hình cây. |
+| Liên hệ | Có nút mở Facebook, Instagram và thông tin điện thoại. |
 
 **Kết quả**
 
-Bố cục thích ứng với màn hình rộng và hẹp. Người xem có thể xem ảnh minh họa của từng sở thích và mở thông tin liên hệ ngay trên trang. Trang chủ nhóm đặt liên kết đến hồ sơ dưới tên **Thư Nguyễn**.
+Bố cục điều chỉnh theo chiều rộng màn hình. Khung xem trước thay đổi theo hình dáng của ảnh minh họa, chẳng hạn khung tròn cho ảnh ở thẻ chiêm tinh.
 
-**Minh chứng**
+#### 3.2.1. Minh chứng trang cá nhân Thư Anh
 
-**Nhánh và tệp dự án**
+**Nhánh**
 
-- [Nhánh `feature/page-thu-anh`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-anh) và [lịch sử commit](https://github.com/Zoto1/TDTT-miniprj/commits/feature/page-thu-anh/).
-- [Tệp `members/thu-anh.html`](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thu-anh.html).
-- [Thư mục ảnh `members/thuanh_images/`](https://github.com/Zoto1/TDTT-miniprj/tree/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images).
-- [Liên kết đến hồ sơ từ thẻ thành viên trong `index.html`](https://github.com/Zoto1/TDTT-miniprj/blob/d8d43e3/index.html#L71-L79).
+- [Nhánh `feature/page-thu-anh`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-anh) và [lịch sử commit trên nhánh](https://github.com/Zoto1/TDTT-miniprj/commits/feature/page-thu-anh/).
 
-**Các commit tiêu biểu**
+**Tệp và thư mục**
 
-| Thay đổi | Commit |
-| --- | --- |
-| Tạo trang cá nhân | [`17e1086`](https://github.com/Zoto1/TDTT-miniprj/commit/17e10865b48ebb18a5cc7d599e53b705812c3ea8) |
-| Cập nhật HTML và CSS | [`0b98c5f`](https://github.com/Zoto1/TDTT-miniprj/commit/0b98c5fb294e0649d3ef0bb32b2bfdad08bdeb8a) |
-| Hoàn thiện hồ sơ, thêm ảnh tương tác và tổ chức thư mục ảnh | [`99e84ff`](https://github.com/Zoto1/TDTT-miniprj/commit/99e84ffa3b585e1967546beaa4f91f16fa033f98) |
-| Tinh chỉnh khung ảnh xem trước | [`e75a878`](https://github.com/Zoto1/TDTT-miniprj/commit/e75a878ba3213ce3f29dd142cda4b691d824076a) |
+- [Tệp `members/thu-anh.html`](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thu-anh.html)
+- Thư mục `members/thuanh_images/` chứa 13 tệp PNG, gồm hình chú cáo, tám ảnh sở thích, hình cây và ba biểu tượng liên hệ. [Xem thư mục ảnh trên GitHub](https://github.com/Zoto1/TDTT-miniprj/tree/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images)
+- Một số tệp ảnh tiêu biểu được sử dụng trực tiếp trong trang. [Hình chú cáo ở phần giới thiệu](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images/fox.png), [ảnh xem trước của sở thích đọc sách](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images/book.png), [hình cây ở phần hành trình phát triển](https://github.com/Zoto1/TDTT-miniprj/blob/e75a878ba3213ce3f29dd142cda4b691d824076a/members/thuanh_images/tree.png)
+- Trang chủ nhóm liên kết đến hồ sơ Thư Anh từ thẻ thành viên Thư Nguyễn. [Xem đoạn mã liên kết trong `index.html`](https://github.com/Zoto1/TDTT-miniprj/blob/d8d43e3/index.html#L71-L79)
+
+**Commit**
+
+- [Commit `17e1086` tạo trang cá nhân](https://github.com/Zoto1/TDTT-miniprj/commit/17e10865b48ebb18a5cc7d599e53b705812c3ea8)
+- [Commit `0b98c5f` cập nhật trang cá nhân](https://github.com/Zoto1/TDTT-miniprj/commit/0b98c5fb294e0649d3ef0bb32b2bfdad08bdeb8a)
+- [Commit `99e84ff` hoàn thiện hồ sơ và thêm ảnh tương tác](https://github.com/Zoto1/TDTT-miniprj/commit/99e84ffa3b585e1967546beaa4f91f16fa033f98)
+- [Commit `e75a878` tinh chỉnh bố cục ảnh xem trước](https://github.com/Zoto1/TDTT-miniprj/commit/e75a878ba3213ce3f29dd142cda4b691d824076a)
 
 ### 3.3. Thực hành xử lý xung đột Git của Thư Anh và Thư Lê
 
