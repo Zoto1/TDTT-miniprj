@@ -5,6 +5,7 @@
 Nhóm 1 xây dựng một website tĩnh giới thiệu nhóm và sáu thành viên trong khuôn khổ môn **Tư duy tính toán**. Mỗi thành viên phụ trách một trang HTML riêng và cộng tác thông qua branch, commit, Pull Request, review và merge trên GitHub.
 
 - **Repository:** [Zoto1/TDTT-miniprj](https://github.com/Zoto1/TDTT-miniprj)
+- **GitHub Pages:** [https://zoto1.github.io/TDTT-miniprj](https://zoto1.github.io/TDTT-miniprj)
 - **Công nghệ:** HTML5, CSS3, Git và GitHub
 
 ## 2. Đóng góp của thành viên
@@ -324,14 +325,14 @@ Hoàn thành trang portfolio cá nhân với nội dung tiếng Anh, giao diện
 
 **Kết quả**
 
-Trang `members/zt.html` đã được merge vào `main` qua PR #4. Bản thiết kế lại nằm trên branch `zt-editor-porfolio` và chưa được merge vào `main` tại thời điểm viết báo cáo.
+Trang `members/zt.html` đã được merge vào `main` qua PR #4. Bản thiết kế lại trên branch `zt-editor-porfolio` đã được merge vào `main` qua [PR #21](https://github.com/Zoto1/TDTT-miniprj/pull/21).
 
 **Minh chứng**
 
 - Feature branch: [`feature/page-zt`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-zt)
 - Pull Request: [PR #4 — Add HCMUS student portfolio](https://github.com/Zoto1/TDTT-miniprj/pull/4)
 - Nhận xét review: [PR #5](https://github.com/Zoto1/TDTT-miniprj/pull/5#issuecomment-7235781166), [PR #7](https://github.com/Zoto1/TDTT-miniprj/pull/7#issuecomment-7235764618), [PR #8](https://github.com/Zoto1/TDTT-miniprj/pull/8#issuecomment-7235803051)
-- Branch thiết kế lại: [`zt-editor-porfolio`](https://github.com/Zoto1/TDTT-miniprj/tree/zt-editor-porfolio)
+- Branch thiết kế lại: [`zt-editor-porfolio`](https://github.com/Zoto1/TDTT-miniprj/tree/zt-editor-porfolio), [PR #21](https://github.com/Zoto1/TDTT-miniprj/pull/21)
 
 #### Hình ảnh minh chứng
 
@@ -373,3 +374,45 @@ e24dc6d 2026-11-25 Zoto1 Init Tree folder
 ```text
 81479f3 2026-11-29 Edit zoto porfolito
 ```
+
+## 4. Phát hành và triển khai (Task 6)
+
+### 4.1. GitHub Pages
+
+**Công việc đã thực hiện**
+
+- Bật GitHub Pages cho repository, nguồn là branch `main`, thư mục gốc `/`.
+- Cập nhật `README.md` và báo cáo với link website.
+
+**Kết quả**
+
+Website hoạt động tại [https://zoto1.github.io/TDTT-miniprj](https://zoto1.github.io/TDTT-miniprj). Trang chủ và các trang thành viên trả về mã HTTP 200.
+
+**Minh chứng**
+
+- Link website: [https://zoto1.github.io/TDTT-miniprj](https://zoto1.github.io/TDTT-miniprj)
+- Trang chủ: [index.html](https://zoto1.github.io/TDTT-miniprj/)
+- Trang cá nhân: [zt](https://zoto1.github.io/TDTT-miniprj/members/zt.html), [khanh](https://zoto1.github.io/TDTT-miniprj/members/khanh.html), [sand](https://zoto1.github.io/TDTT-miniprj/members/sand.html), [thien](https://zoto1.github.io/TDTT-miniprj/members/thien.html), [thu-anh](https://zoto1.github.io/TDTT-miniprj/members/thu-anh.html), [thu-le](https://zoto1.github.io/TDTT-miniprj/members/thu-le.html)
+
+### 4.2. Git tag `v1.0.0`
+
+**Công việc đã thực hiện**
+
+- Cập nhật `README.md` và `CHANGELOG.md` với thông tin của bản phát hành.
+- Tạo tag annotated `v1.0.0` trên `main` và đẩy lên GitHub:
+
+```bash
+git switch main && git pull
+git tag -a v1.0.0 -m "Release v1.0.0"
+git push origin v1.0.0
+```
+
+**Kết quả**
+
+Tag `v1.0.0` đánh dấu bản phát hành đầu tiên của website.
+
+**Minh chứng**
+
+- Danh sách tag: [github.com/Zoto1/TDTT-miniprj/tags](https://github.com/Zoto1/TDTT-miniprj/tags)
+- Changelog: [CHANGELOG.md](../CHANGELOG.md)
+- _(Bổ sung ảnh chụp kết quả `git show v1.0.0` và trang Tags trên GitHub sau khi tạo tag.)_
