@@ -1,0 +1,18 @@
+assets/style.css
+  h_a910a13e260132 613
+docs/REPORT.md
+  h_a910a13e260132 15,97-100,108-121,126,130-188
+index.html
+  h_a910a13e260132 59,71,83,95,107,119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1c09bb5dd336ca7d01f6e4101cd68bf074298207",
+  "prompts": {},
+  "humans": {
+    "h_a910a13e260132": {
+      "author": "DrakyNeUwU <vipprovip201@gmail.com>"
+    }
+  }
+}
