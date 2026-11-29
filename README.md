@@ -70,4 +70,4 @@ Font của các trang được lưu sẵn trong thư mục `fonts/`, nên không
 - Repository: <https://github.com/Zoto1/TDTT-miniprj>
 - Báo cáo dự án: [docs/REPORT.md](docs/REPORT.md)
 - Changelog: [CHANGELOG.md](CHANGELOG.md)
-- Website (GitHub Pages): _(chưa triển khai — điền link sau khi bật Pages)_
+- Website (GitHub Pages): https://zoto1.github.io/TDTT-miniprj/
