@@ -11,9 +11,10 @@ Nhóm 1 xây dựng một website tĩnh giới thiệu nhóm và sáu thành vi�
 
 | Thành viên | Nhiệm vụ | Đóng góp hiện tại | Minh chứng |
 | --- | --- | --- | --- |
-| Sand (Harvey Huynh) | Xây dựng trang cá nhân | Đã xây dựng trang portfolio Sand và thêm ảnh đại diện trên feature branch | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-sand), [Commit 42737b7](https://github.com/Zoto1/TDTT-miniprj/commit/42737b77c13c3f1df3751e0d742aa83000910f7a) |
-| Thư Anh (Thư Nguyễn trên trang chủ) | Xây dựng trang cá nhân và thực hành xung đột Git | Xây dựng hồ sơ cá nhân, thêm ảnh tương tác cho phần sở thích và đưa thay đổi tiêu đề trang chủ lên nhánh thực hành | `17e1086`, `99e84ff`, `e75a878`, `547191d` |
-| Thư Lê | Thực hành xử lý xung đột Git | Sửa tiêu đề trang chủ và hợp nhất hai phiên bản tiêu đề trên nhánh thực hành | `09a7cd9`, `9c1e099` |
+| Sand (Harvey Huynh) | Task 2, Task 3 — Xây dựng trang cá nhân | Đã xây dựng trang portfolio Sand và thêm ảnh đại diện trên feature branch | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-sand), [Commit 42737b7](https://github.com/Zoto1/TDTT-miniprj/commit/42737b77c13c3f1df3751e0d742aa83000910f7a) |
+| Huy Khánh (`@DrakyNeUwU`) | Xây dựng trang chủ `index.html`, điều hướng chung và trang cá nhân `members/khanh.html` | Hoàn thiện trang chủ Nhóm 1 (kèm dark/light theme, ảnh nhóm, thẻ 6 thành viên, phần đồ án chung) và trang portfolio cá nhân tích hợp CV cùng hiệu ứng chuyển cảnh mượt | [PR #5](https://github.com/Zoto1/TDTT-miniprj/pull/5), [PR #6](https://github.com/Zoto1/TDTT-miniprj/pull/6), [Commit bd8907b](https://github.com/Zoto1/TDTT-miniprj/commit/bd8907b9cd05af73a67c489e40bba2397d93c699), [Commit 88e987e](https://github.com/Zoto1/TDTT-miniprj/commit/88e987e1bc2a4c2fe7caeda9b2d15b95693f46fb) |
+| Thư Lê | Task 2, Task 3, Task 4 — Trang portfolio và merge conflict | Dựng trang portfolio theo Figma (hero, 10 things, Contact), tách CSS/assets, thêm hiệu ứng; cùng Thư Anh tạo và resolve conflict trên tiêu đề `index.html` | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-le), [Commit 02e9ead](https://github.com/Zoto1/TDTT-miniprj/commit/02e9eaded0d86ba692e2398a95f591e45100e2ea), [Conflict branch](https://github.com/Zoto1/TDTT-miniprj/tree/merge-conflict-situation), [Resolve 9c1e099](https://github.com/Zoto1/TDTT-miniprj/commit/9c1e09993bcfd4d6489e06a7dad5653ef1205a78) |
+| Nguyễn Hiếu Thiện (25127504) | Xây dựng trang cá nhân và thực hành Git Revert | Hoàn thành trang portfolio, thiết kế responsive, tích hợp Dark/Light Mode, thực hiện Pull Request và tạo commit lỗi cho Task 5 | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thien), [PR #14](https://github.com/Zoto1/TDTT-miniprj/pull/14), [Commit a26a042](https://github.com/Zoto1/TDTT-miniprj/commit/a26a042) |
 
 > Các thành viên khác bổ sung hàng đóng góp của mình vào bảng trên.
 
@@ -92,3 +93,133 @@ Lần thực hành cho thấy Git từ chối lượt đẩy khi remote có comm
 - [Nhánh thực hành `merge-conflict-situation`](https://github.com/Zoto1/TDTT-miniprj/tree/merge-conflict-situation) và [lịch sử commit của nhánh](https://github.com/Zoto1/TDTT-miniprj/commits/merge-conflict-situation/).
 - Hai thay đổi ở cùng dòng tiêu đề. [Commit `547191d` của Thư Anh](https://github.com/Zoto1/TDTT-miniprj/commit/547191d8e48104601907e77925c4244d349b5527), [commit `09a7cd9` của Thư Lê](https://github.com/Zoto1/TDTT-miniprj/commit/09a7cd9ae1bb8ac157d43c6b942f44ff309bebcd).
 - Kết quả hợp nhất hai thay đổi. [Commit `9c1e099`](https://github.com/Zoto1/TDTT-miniprj/commit/9c1e09993bcfd4d6489e06a7dad5653ef1205a78), [tệp `index.html` sau hợp nhất](https://github.com/Zoto1/TDTT-miniprj/blob/9c1e09993bcfd4d6489e06a7dad5653ef1205a78/index.html#L31-L39).
+### 3.2. Trang chủ nhóm và trang portfolio cá nhân của Huy Khánh
+
+**Công việc đã thực hiện**
+
+- Xây dựng trang chủ nhóm tại `index.html`, stylesheet dùng chung `assets/style.css` và bộ chuyển đổi sáng/tối `assets/theme.js` (lưu trạng thái bằng `localStorage`).
+- Thiết kế phần mở đầu với ảnh họp nhóm thật, lưới 6 thẻ thành viên liên kết trực tiếp đến 6 trang trong `members/`, phần câu chuyện nhóm (3 bước phát triển) và phần giới thiệu đồ án chung *Trợ lý lập kế hoạch du lịch ảo (Travel Planning Virtual Assistant)*.
+- Xây dựng trang cá nhân tại `members/khanh.html` cùng `assets/khanh.css`, `assets/khanh.js` thuần HTML/CSS/Vanilla JS: bố cục sidebar trái cố định (chuyển thành topbar/drawer gọn trên điện thoại), tích hợp CV PDF tại `assets/docs/CV_NguyenHuyKhanh.pdf`, giới thiệu dự án nhóm, kỹ năng theo 3 nhóm, thông tin liên hệ và thanh điều hướng giữa 6 thành viên.
+- Bổ sung hiệu ứng chuyển cảnh Fixed Stage kết hợp `clip-path` mượt theo cuộn chuột trên desktop (`>= 960px`), tự động trả về luồng cuộn bình thường trên thiết bị di động và chế độ giảm chuyển động (`prefers-reduced-motion`).
+- Thực hiện tách nhánh riêng cho từng phần việc (`feature/homepage-nav-review`, `feature/page-khanh-review`, `docs/report-khanh-contribution`) và gửi Pull Request vào `main`.
+
+**Kết quả**
+
+- Trang chủ `index.html` đã được merge vào `main` qua PR #5, hiển thị đầy đủ 6 thành viên, hỗ trợ giao diện sáng/tối và hiển thị gọn trên cả desktop (`1440px`) lẫn mobile (`390px`).
+- Trang cá nhân `members/khanh.html` (PR #6) hoạt động ổn định, không lỗi console, liên kết chéo đầy đủ về trang chủ và các thành viên khác trong nhóm.
+
+**Minh chứng**
+
+- Feature branches: [`feature/homepage-nav-review`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/homepage-nav-review), [`feature/page-khanh-review`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-khanh-review)
+- Pull Requests: [PR #5 (Merged — Trang chủ & CSS dùng chung)](https://github.com/Zoto1/TDTT-miniprj/pull/5), [PR #6 (Open — Trang cá nhân Huy Khánh)](https://github.com/Zoto1/TDTT-miniprj/pull/6)
+- Commits tiêu biểu:
+  - [`eb4fd61 - Use real group Discord call screenshot as homepage hero cover`](https://github.com/Zoto1/TDTT-miniprj/commit/eb4fd61)
+  - [`bbc037a - Refine homepage hero clarity, readable member cards, team story timeline, and project showcase`](https://github.com/Zoto1/TDTT-miniprj/commit/bbc037a)
+  - [`bd8907b - Keep mobile homepage header nav on single row with anchored theme toggle`](https://github.com/Zoto1/TDTT-miniprj/commit/bd8907b9cd05af73a67c489e40bba2397d93c699)
+  - [`b2aa106 - Remove Hero top-right CTA and add Fixed Stage scrubbed clip-path scroll transitions`](https://github.com/Zoto1/TDTT-miniprj/commit/b2aa106)
+  - [`88e987e - Focus course version of khanh.html on Group 1 project and concise About section`](https://github.com/Zoto1/TDTT-miniprj/commit/88e987e1bc2a4c2fe7caeda9b2d15b95693f46fb)
+- File chính: [`index.html`](https://github.com/Zoto1/TDTT-miniprj/blob/main/index.html), [`assets/style.css`](https://github.com/Zoto1/TDTT-miniprj/blob/main/assets/style.css), [`members/khanh.html`](https://github.com/Zoto1/TDTT-miniprj/blob/feature/page-khanh-review/members/khanh.html)
+
+### 3.3. Trang portfolio cá nhân của Thư Lê
+
+**Công việc đã thực hiện**
+
+- Tạo trang cá nhân tại `members/thu-le.html` từ frame thiết kế Figma `1440x4180`, gồm 3 phần: hero giới thiệu, bảng “10 things you need to know about me” và Contact.
+- Tách stylesheet riêng tại `assets/thu-le.css`, dùng font local trong `fonts/` và ảnh/assets Figma trong `TLimages/`; dọn các file trùng ở root.
+- Dựng nền texture giấy cho phần “10 things” với lớp phủ xanh `20%` đúng thiết kế Figma.
+- Thêm hiệu ứng: chữ About → Melanie Le, ảnh hero tỏa ra từ tâm (star effect), tiêu đề và từng ô “10 things” hiện khi cuộn tới; có hỗ trợ `prefers-reduced-motion`.
+- Tham gia Task 4: cùng Thư Anh tạo conflict có chủ đích trên tiêu đề `index.html` tại branch `merge-conflict-situation`, sau đó phối hợp resolve bằng “accept both”.
+
+**Kết quả**
+
+Trang Thư Lê hiển thị đúng bố cục thiết kế trên desktop và mobile, có liên kết về trang chủ nhóm. Conflict trên `index.html` đã được giải quyết; working tree sạch và lịch sử commit thể hiện đóng góp của cả Thư Anh lẫn Thư Lê.
+
+**Minh chứng**
+
+- Feature branch: [`feature/page-thu-le`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-le)
+- Commit: [`5b1e1a4 - add picture page`](https://github.com/Zoto1/TDTT-miniprj/commit/5b1e1a49f0cf75836b610575e8b530ac222517df), [`4a5e655 - page 10 facts you need to know about`](https://github.com/Zoto1/TDTT-miniprj/commit/4a5e6556bd3168113e7f4366c909f005538fa5a0), [`8436fd0 - add contact section`](https://github.com/Zoto1/TDTT-miniprj/commit/8436fd0cedd7aaa4c456048b7987f47f6593d89b), [`b7557e5 - effect for first section`](https://github.com/Zoto1/TDTT-miniprj/commit/b7557e537eaf63f450111db1d61fac4a33063c4b), [`2d1fb02 - add effect for facts section`](https://github.com/Zoto1/TDTT-miniprj/commit/2d1fb024ff888ca859c4f9f2f1a792264018ed0d), [`02e9ead - update file in correct place`](https://github.com/Zoto1/TDTT-miniprj/commit/02e9eaded0d86ba692e2398a95f591e45100e2ea)
+- File HTML: [`members/thu-le.html`](https://github.com/Zoto1/TDTT-miniprj/blob/feature/page-thu-le/members/thu-le.html)
+- File CSS: [`assets/thu-le.css`](https://github.com/Zoto1/TDTT-miniprj/blob/feature/page-thu-le/assets/thu-le.css)
+- Merge conflict branch: [`merge-conflict-situation`](https://github.com/Zoto1/TDTT-miniprj/tree/merge-conflict-situation)
+- Commit conflict: [`547191d - student A (Thu-Anh): update tittle in index.html`](https://github.com/Zoto1/TDTT-miniprj/commit/547191d8e48104601907e77925c4244d349b5527), [`09a7cd9 - Student B (Thu Le): update title in index.html`](https://github.com/Zoto1/TDTT-miniprj/commit/09a7cd9ae1bb8ac157d43c6b942f44ff309bebcd)
+- Commit resolve: [`9c1e099 - accept both change to solve conflict`](https://github.com/Zoto1/TDTT-miniprj/commit/9c1e09993bcfd4d6489e06a7dad5653ef1205a78)
+- Hướng dẫn kịch bản: `docs/MERGE-CONFLICT-GUIDE.md` trên branch `merge-conflict-situation`
+
+### 3.4. Trang portfolio cá nhân của Nguyễn Hiếu Thiện
+
+- **Họ và tên:** Nguyễn Hiếu Thiện
+- **MSSV:** 25127504
+- **Lớp:** 25C07
+- **GitHub:** thienguyen0302-art
+
+**Công việc đã thực hiện**
+
+- Cấu hình thông tin Git cá nhân và clone repository của nhóm.
+- Tạo và làm việc trên branch `feature/page-thien`.
+- Xây dựng trang cá nhân tại `members/thien.html` bằng HTML5 và CSS3.
+- Thiết kế giao diện riêng tại `assets/thien.css`.
+- Trình bày nội dung bằng tiếng Anh, bao gồm thông tin cá nhân, kỹ năng, vai trò trong dự án, sở thích và mục tiêu.
+- Thiết kế giao diện responsive, sử dụng các khối nội dung bo góc.
+- Đồng bộ màu sắc và font chữ với trang chủ của nhóm.
+- Tích hợp chức năng chuyển đổi Light Mode và Dark Mode thông qua JavaScript dùng chung.
+- Bổ sung ảnh đại diện và các liên kết GitHub, Email, Facebook.
+- Thực hiện commit, push, Pull Request và nhận review từ thành viên khác.
+
+**Lịch sử commit**
+
+| Commit | Nội dung |
+| --- | --- |
+| `0481870` | Add personal profile page structure |
+| `1521667` | Translate profile to English and add project contributions |
+| `4050f1a` | Design responsive portfolio with consistent theme and typography |
+| `2a342d8` | Refine profile identity and add contact links |
+| `3bd8c40` | Revert "Add Hieu Thien's personal portfolio page" |
+| `1164ea2` | Khôi phục trang cá nhân bằng cách hoàn tác commit Revert |
+| `a26a042` | Introduce broken navigation link for revert exercise |
+
+**Quá trình thực hiện Pull Request**
+
+- PR #11: Đưa trang portfolio cá nhân vào branch main.
+- PR #12: Hoàn tác thay đổi từ PR #11, có nhận xét của thành viên khác trước khi merge.
+- PR #14: Khôi phục trang portfolio và merge vào main.
+
+**Kết quả**
+
+Hoàn thành trang portfolio cá nhân với nội dung tiếng Anh, giao diện responsive và chức năng chuyển đổi chế độ sáng/tối. Trang cá nhân đã được tích hợp vào branch main thông qua Pull Request #14.
+
+**Minh chứng**
+
+- Feature branch: [`feature/page-thien`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thien)
+- Branch thực hành: [`exercise/broken-navigation`](https://github.com/Zoto1/TDTT-miniprj/tree/exercise/broken-navigation)
+- Pull Request ban đầu: [PR #11](https://github.com/Zoto1/TDTT-miniprj/pull/11)
+- Pull Request Revert: [PR #12](https://github.com/Zoto1/TDTT-miniprj/pull/12)
+- Pull Request khôi phục: [PR #14](https://github.com/Zoto1/TDTT-miniprj/pull/14)
+- Commit tạo liên kết lỗi: [`a26a042`](https://github.com/Zoto1/TDTT-miniprj/commit/a26a042)
+- File HTML: [`members/thien.html`](https://github.com/Zoto1/TDTT-miniprj/blob/main/members/thien.html)
+- File CSS: [`assets/thien.css`](https://github.com/Zoto1/TDTT-miniprj/blob/main/assets/thien.css)
+
+#### Hình ảnh minh chứng
+
+**Hình 1. Cấu hình Git cá nhân**
+
+![Cấu hình Git cá nhân](images/thien-git-config.png)
+
+**Hình 2. Lịch sử commit**
+
+![Lịch sử commit](images/thien-commits.png)
+
+**Hình 3. Nhận xét và merge PR #12**
+
+![Nhận xét và merge PR #12](images/thien-pr12-revert.png)
+
+**Hình 4. Merge PR #14**
+
+![Merge PR #14](images/thien-pr-merged.png)
+
+**Hình 5. Giao diện Dark Mode**
+
+![Giao diện Dark Mode](images/thien-dark-mode.png)
+
+**Hình 6. Giao diện Light Mode**
+
+![Giao diện Light Mode](images/thien-light-mode.png)
