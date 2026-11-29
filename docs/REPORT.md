@@ -62,7 +62,7 @@ Trang cá nhân giới thiệu Thư Anh, sinh viên năm hai ngành Công nghệ
 
 Bố cục điều chỉnh theo chiều rộng màn hình. Khung xem trước thay đổi theo hình dáng của ảnh minh họa, chẳng hạn khung tròn cho ảnh ở thẻ chiêm tinh.
 
-#### 3.2.1. Minh chứng trang cá nhân Thư Anh
+**Minh chứng trang cá nhân**
 
 **Nhánh**
 
