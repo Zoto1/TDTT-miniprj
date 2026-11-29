@@ -221,3 +221,34 @@ Trang `members/zt.html` đã được merge vào `main` qua PR #4. Bản thiết
 **Hình 2. Chuyển sang branch `docs/report-zt` để viết báo cáo**
 
 ![Chuyển sang branch docs/report-zt](images/zt-switch-branch.png)
+
+#### Kết quả lệnh Git
+
+Các lệnh dưới đây được chạy trên repository và dán lại nguyên văn kết quả.
+
+**Commit của Zt trên `main`:** `git log origin/main --author="Zoto1" --no-merges --format='%h %ad %an %s' --date=short`
+
+```text
+785f52c 2026-11-27 Zoto1 Preserve shared project files
+c5a1d28 2026-11-27 Zoto1 Add Zt introduction
+e24dc6d 2026-11-25 Zoto1 Init Tree folder
+```
+
+**Branch của Zt trên remote:** `git branch -r | grep -i zt`
+
+```text
+  origin/feature/page-zt
+  origin/zt-editor-porfolio
+```
+
+**Trạng thái PR #4:** `gh pr view 4 --json number,title,state,headRefName,baseRefName,mergedAt`
+
+```text
+#4 Add HCMUS student portfolio | MERGED | feature/page-zt -> main | merged 2026-11-27T11:02:19Z
+```
+
+**Commit mới nhất trên `zt-editor-porfolio`:** `git log zt-editor-porfolio --format='%h %ad %s' --date=short -1`
+
+```text
+81479f3 2026-11-29 Edit zoto porfolito
+```
