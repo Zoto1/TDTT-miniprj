@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    .contact-section {
+      margin: 40px auto;
+      text-align: center;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .contact-action {
+      display: inline-grid;
+      place-items: center;
+      box-sizing: border-box;
+      width: 64px;
+      height: 64px;
+      padding: 0;
+      border: 1px solid #ccdff0;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #e2effb;
+      color: #123a63;
+      font: bold 1rem Arial, sans-serif;
+      text-decoration: none;
+    }
+
+    .contact-action img {
+      --icon-scale: 1;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(var(--icon-scale));
+    }
+
+    .contact-action img.contact-icon-facebook {
+      --icon-scale: 1.5;
+    }
+
+    .contact-action img.contact-icon-phone {
+      --icon-scale: 1.25;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .contact-action:is(:hover, :focus-visible) img {
+        transform: scale(calc(var(--icon-scale) * 1.12));
+        transition: transform 180ms ease;
+        animation: contact-glow 480ms ease-out;
+      }
+
+      @keyframes contact-glow {
+        50% {
+          filter: brightness(1.25);
+        }
+      }
+    }
+
+    button.contact-action {
+      cursor: pointer;
+    }
+
+    .contact-action:hover,
+    .contact-action:focus-visible {
+      background: #123a63;
+      color: white;
+    }
+
+    body {
+      background-color: #f7fbff;
+      font-family: Arial, sans-serif;
+    }
+
+    main {
+      color: #20364d;
+    }
+
+    main p {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    main h2 {
+      color: #123a63;
+    }
+
+    .about-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) clamp(100px, 20vw, 170px);
+      align-items: center;
+      gap: 24px;
+    }
+
+    .about-card,
+    .learning-goals-card {
+      box-sizing: border-box;
+      max-width: 950px;
+      margin: 32px auto;
+      padding: clamp(20px, 4vw, 36px);
+      border: 1px solid #ccdff0;
+      border-inline-start: 5px solid #17618b;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #e2effb, #f5faff);
+      box-shadow: 0 8px 24px rgba(18, 58, 99, 0.12);
+    }
+
+    .about-card h2,
+    .learning-goals-card h2 {
+      margin: 0 0 14px;
+      font-size: clamp(1.35rem, 4vw, 1.85rem);
+    }
+
+    .about-card p,
+    .learning-goals-card p {
+      max-width: 68ch;
+      margin: 0;
+    }
+
+    .about-card p + p,
+    .learning-goals-card p + p {
+      margin-top: 12px;
+    }
+
+    .about-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+    }
+
+    @media (max-width: 540px) {
+      .about-card {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .about-card img {
+        width: min(140px, 100%);
+        justify-self: center;
+        grid-row: 1;
+      }
+    }
+
+    .interests {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 30px;
+      background-color: #eff7ff;
+      border-radius: 20px;
+      text-align: center;
+    }
+
+    .interests h2 {
+      font-size: 32px;
+      color: #123a63;
+      margin-bottom: 10px;
+    }
+
+    .interests .subtitle {
+      color: #17618b;
+      margin-bottom: 30px;
+    }
+
+    .interests > p {
+      max-width: 68ch;
+      margin-inline: auto;
+      text-align: left;
+    }
+
+    .interest-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .interest-card {
+      position: relative;
+      background-color: white;
+      padding: 25px 15px;
+      border: 1px solid #ccdff0;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(18, 58, 99, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    .interest-preview {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      display: block;
+      max-width: 100%;
+      max-height: 100%;
+      border-radius: 12px;
+      background: #f5faff;
+      box-shadow: 0 8px 20px rgba(18, 58, 99, 0.15);
+      transform: translate(-50%, -50%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .interest-preview-round {
+      border-radius: 50%;
+    }
+
+    @media (hover: hover) {
+      .interest-card:hover .interest-preview {
+        opacity: 1;
+      }
+
+      .interest-card:hover .interest-preview ~ :is(h3, p) {
+        visibility: hidden;
+      }
+    }
+
+    .interest-card h3 {
+      font-size: 17px;
+      color: #174b75;
+      margin-bottom: 8px;
+    }
+
+    .interest-card p {
+      color: #384f66;
+    }
+
+    .interest-card:hover {
+      transform: translateY(-8px);
+      background-color: #e2effb;
+      box-shadow: 0 8px 20px rgba(18, 58, 99, 0.15);
+    }
+
+    @media (max-width: 768px) {
+      .interest-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 400px) {
+      .interest-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .learning-journey {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 35px 25px;
+      background: #eff7ff;
+      border-radius: 24px;
+    }
+
+    .learning-journey h2 {
+      text-align: center;
+      font-size: 30px;
+      color: #123a63;
+      margin-bottom: 10px;
+    }
+
+    .journey-subtitle {
+      text-align: center;
+      font-style: italic;
+      color: #17618b;
+      margin-bottom: 35px;
+    }
+
+    .journey-timeline {
+      position: relative;
+      max-width: 750px;
+      margin: auto;
+    }
+    .journey-timeline::before {
+      content: "";
+      position: absolute;
+      top: 30px;
+      bottom: 30px;
+      left: 29px;
+      width: 2px;
+      background: #aac9e1;
+    }
+
+    .journey-item {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 25px;
+    }
+
+    .journey-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .journey-icon {
+      position: relative;
+      z-index: 1;
+      width: 60px;
+      height: 60px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #d7e9f8;
+      border-radius: 50%;
+      font-size: 30px;
+      transition: transform 0.3s ease;
+    }
+
+    .journey-icon img {
+      width: 100%;
+      height: 100%;
+      border-radius: inherit;
+      object-fit: cover;
+    }
+
+    .journey-content {
+      flex: 1;
+      padding: 20px;
+      background: white;
+      border-radius: 16px;
+      border: 1px solid #d7e9f8;
+      box-shadow: 0 4px 12px rgba(18, 58, 99, 0.06);
+      transition: all 0.3s ease;
+    }
+
+    .journey-content h3 {
+      color: #174b75;
+      font-size: 18px;
+      margin: 0 0 8px;
+    }
+
+    .journey-content p {
+      color: #384f66;
+      margin: 0;
+    }
+    .journey-item:hover .journey-content {
+      transform: translateX(5px);
+      background: #e2effb;
+      box-shadow: 0 6px 18px rgba(18, 58, 99, 0.12);
+    }
+
+    .journey-item:hover .journey-icon {
+      transform: scale(1.12) rotate(-8deg);
+    }
+    @media (max-width: 600px) {
+      .learning-journey {
+        padding: 25px 15px;
+      }
+
+      .journey-item {
+        gap: 12px;
+      }
+
+      .journey-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 24px;
+      }
+
+      .journey-timeline::before {
+        left: 22px;
+      }
+
+      .journey-content {
+        padding: 15px;
+      }
+
+      .journey-content h3 {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="about-card" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title"> Giới thiệu bản thân</h2>
+        <p>Xin chào, mình là Thư Anh, hiện đang là sinh viên năm hai ngành Công nghệ thông tin của trường Đại học Khoa học Tự nhiên.</p>
+        <p>Mình thích khám phá những điều mới mẻ, tìm hiểu những kiến thức thú vị và lắng nghe những góc nhìn khác nhau của mọi người về thế giới xung quanh.</p>
+      </div>
+      <img src="thuanh_images/fox.png" alt="Hình minh họa chú cáo">
+    </section>
+    <section class="interests" aria-labelledby="interests-title">
+      <h2 id="interests-title">Sở thích cá nhân</h2>
+      <p>Trong thời gian rảnh, mình thích theo dõi các cuộc thảo luận về trí tuệ nhân tạo, khám phá những công cụ AI thú vị và tìm hiểu cách công nghệ đang thay đổi cuộc sống của chúng ta.</p>
+      <p>Bên cạnh đó,mình thích đọc sách, xem phim, nghe nhạc và đi dạo. Mình cũng có niềm yêu thích với những chủ đề mới lạ, đặc biệt là tâm linh, tử vi và những quan niệm phương Đông về con người và cuộc sống. </p>
+
+      <div class="interest-grid">
+        <div class="interest-card">
+          <img class="interest-preview" src="thuanh_images/book.png" alt="">
+          <h3>Reading</h3>
+          <p>Đọc sách</p>
+        </div>
+
+        <div class="interest-card">
+          <img class="interest-preview" src="thuanh_images/film.png" alt="">
+          <h3>Movies</h3>
+          <p>Xem phim</p>
+        </div>
+
+        <div class="interest-card">
+          <img class="interest-preview" src="thuanh_images/music.png" alt="">
+          <h3>Music</h3>
+          <p>Nghe nhạc</p>
+        </div>
+
+        <div class="interest-card">
+          <img class="interest-preview" src="thuanh_images/%C4%91i%20d%E1%BA%A1o.png" alt="">
+          <h3>Walking</h3>
+          <p>Đi dạo</p>
+        </div>
+
+        <div class="interest-card">
+          <img class="interest-preview" src="thuanh_images/t%C3%A2m%20linh.png" alt="">
+          <h3>Spirituality</h3>
+          <p>Tìm hiểu tâm linh</p>
+        </div>
+
+        <div class="interest-card">
+          <img class="interest-preview interest-preview-round" src="thuanh_images/tuvi.png" alt="">
+          <h3>Astrology</h3>
+          <p>Tìm hiểu tử vi</p>
+        </div>
+
+        <div class="interest-card">
+          <img class="interest-preview" src="thuanh_images/AI.png" alt="">
+          <h3>AI &amp; Technology</h3>
+          <p>Khám phá công nghệ AI</p>
+        </div>
+
+        <div class="interest-card">
+          <img class="interest-preview" src="thuanh_images/kh%C3%A1m%20ph%C3%A1.png" alt="">
+          <h3>Exploration</h3>
+          <p>Tìm hiểu những chủ đề mới lạ</p>
+        </div>
+      </div>
+    </section>
+    <section class="learning-goals-card" aria-labelledby="learning-title">
+      <h2 id="learning-title">Mục tiêu học tập</h2>
+      <p>Mình mong muốn học thêm những điều mới mà không quên đi những kiến thức cũ. Đối với mình, học tập không chỉ vì điểm số mà còn là cơ hội để mở rộng hiểu biết và khám phá những điều bản thân chưa biết.</p>
+      <p>Mình muốn tiến bộ theo nhịp độ của riêng mình, không ngừng học hỏi và cố gắng từng chút một mỗi ngày.</p>
+    </section>
+    <section class="learning-journey">
+      <h2>Little by little, day by day</h2>
+
+      <div class="journey-timeline">
+        <div class="journey-item">
+          <div class="journey-icon"><img src="thuanh_images/tree.png" alt=""></div>
+          <div class="journey-content">
+            <h3>Keep My Roots</h3>
+            <p>Ôn tập và củng cố những kiến thức đã học.</p>
+          </div>
+        </div>
+
+        <div class="journey-item">
+          <div class="journey-icon"><img src="thuanh_images/tree.png" alt=""></div>
+          <div class="journey-content">
+            <h3>Stay Curious</h3>
+            <p>Không ngừng khám phá những kiến thức mới.</p>
+          </div>
+        </div>
+
+        <div class="journey-item">
+          <div class="journey-icon"><img src="thuanh_images/tree.png" alt=""></div>
+          <div class="journey-content">
+            <h3>Grow at My Own Pace</h3>
+            <p>Kiên trì cố gắng và tiến bộ theo nhịp độ của riêng mình.</p>
+          </div>
+        </div>
+
+        <div class="journey-item">
+          <div class="journey-icon"><img src="thuanh_images/tree.png" alt=""></div>
+          <div class="journey-content">
+            <h3>Become Better</h3>
+            <p>Hoàn thiện bản thân từng chút một mỗi ngày.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="contact-section" aria-labelledby="contact-title">
+      <h2 id="contact-title">Liên hệ</h2>
+      <div class="contact-actions">
+        <a class="contact-action" href="https://www.facebook.com/anhhthuu.nn" aria-label="Facebook">
+          <img class="contact-icon-facebook" src="thuanh_images/fb.png" alt="">
+        </a>
+        <a class="contact-action" href="https://www.instagram.com/auhthum_n" aria-label="Instagram">
+          <img src="thuanh_images/ig.png" alt="">
+        </a>
+        <button class="contact-action" type="button" aria-label="Số điện thoại"
+                aria-controls="contact-phone" aria-expanded="false">
+          <img class="contact-icon-phone" src="thuanh_images/phone.png" alt="">
+        </button>
+      </div>
+      <p id="contact-phone" hidden>0944280827</p>
+    </section>
+  </main>
+  <script>
+    const phoneButton = document.querySelector('[aria-controls="contact-phone"]');
+    const phoneDetails = document.getElementById('contact-phone');
+
+    phoneButton.addEventListener('click', () => {
+      phoneDetails.hidden = !phoneDetails.hidden;
+      phoneButton.setAttribute('aria-expanded', String(!phoneDetails.hidden));
+    });
+  </script>
+</body>
+</html>
