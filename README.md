@@ -6,12 +6,12 @@ Website tĩnh giới thiệu **Nhóm 1** và sáu thành viên, thực hiện tr
 
 | Thành viên | MSSV | GitHub | Trang cá nhân |
 |---|---|---|---|
-| Huy Khánh | _(điền MSSV)_ | [@DrakyNeUwU](https://github.com/DrakyNeUwU) | [members/khanh.html](members/khanh.html) |
-| Nguyễn Minh Nhật (Zt) | 25127446 | [@Zoto1](https://github.com/Zoto1) | [members/zt.html](members/zt.html) |
-| Sand (Harvey Huynh) | _(điền MSSV)_ | [@sand012](https://github.com/sand012) | [members/sand.html](members/sand.html) |
-| Thư Lê | _(điền MSSV)_ | [@thhuule](https://github.com/thhuule) | [members/thu-le.html](members/thu-le.html) |
+|Nguyễn Huy Khánh | 25127375 | [@DrakyNeUwU](https://github.com/DrakyNeUwU) | [members/khanh.html](members/khanh.html) |
+| Nguyễn Minh Nhật  | 25127446 | [@Zoto1](https://github.com/Zoto1) | [members/zt.html](members/zt.html) |
+| Huỳnh Nhật Hạ | 25127151 | [@sand012](https://github.com/sand012) | [members/sand.html](members/sand.html) |
+| Lê Hữu Anh Thư |25127512 | [@thhuule](https://github.com/thhuule) | [members/thu-le.html](members/thu-le.html) |
 | Nguyễn Hiếu Thiện | 25127504 | [@thienguyen0302-art](https://github.com/thienguyen0302-art) | [members/thien.html](members/thien.html) |
-| Thư Anh | _(điền MSSV)_ | [@ThuAhn](https://github.com/ThuAhn) | [members/thu-anh.html](members/thu-anh.html) |
+|Nguyễn Ngọc Anh Thư| 25127320 | [@ThuAhn](https://github.com/ThuAhn) | [members/thu-anh.html](members/thu-anh.html) |
 
 ## Features
 
