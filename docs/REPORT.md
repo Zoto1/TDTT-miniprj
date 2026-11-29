@@ -12,7 +12,7 @@ Nhóm 1 xây dựng một website tĩnh giới thiệu nhóm và sáu thành vi�
 
 | Thành viên | Nhiệm vụ | Đóng góp hiện tại | Minh chứng |
 | --- | --- | --- | --- |
-| Sand (Harvey Huynh) | Task 2, Task 3 — Xây dựng trang cá nhân | Đã xây dựng trang portfolio Sand và thêm ảnh đại diện trên feature branch | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-sand), [Commit 42737b7](https://github.com/Zoto1/TDTT-miniprj/commit/42737b77c13c3f1df3751e0d742aa83000910f7a) |
+| Sand (Harvey Huynh) | Task 2, Task 3 — Trang cá nhân và PR. Task 5 — Hoàn tác liên kết sai. Soạn bản README tiếng Anh. | Xây dựng portfolio và thêm ảnh đại diện, khôi phục liên kết Home trên trang Thiện bằng `git revert`, soạn bản README tiếng Anh trên nhánh tài liệu | [PR #7](https://github.com/Zoto1/TDTT-miniprj/pull/7), [PR #17](https://github.com/Zoto1/TDTT-miniprj/pull/17), [Bản README tiếng Anh](https://github.com/Zoto1/TDTT-miniprj/blob/26b9918/README.md) |
 | Nguyễn Huy Khánh (`@DrakyNeUwU`) | Task 1, Task 2, Task 3, Task 7 — Trang chủ `index.html`, trang cá nhân `members/khanh.html`, review/merge PR và báo cáo | Hoàn thiện trang chủ Nhóm 1 (dark/light theme, ảnh nhóm, thẻ 6 thành viên, phần đồ án chung), xây dựng trang portfolio cá nhân tích hợp CV PDF cùng hiệu ứng chuyển cảnh mượt, review và merge các PR #19, #20, #21, bổ sung ảnh minh chứng vào `docs/images/` | [PR #5](https://github.com/Zoto1/TDTT-miniprj/pull/5), [PR #6](https://github.com/Zoto1/TDTT-miniprj/pull/6), [PR #9](https://github.com/Zoto1/TDTT-miniprj/pull/9), [PR #10](https://github.com/Zoto1/TDTT-miniprj/pull/10), [Review PR #21](https://github.com/Zoto1/TDTT-miniprj/pull/21), [Commit bd8907b](https://github.com/Zoto1/TDTT-miniprj/commit/bd8907b9cd05af73a67c489e40bba2397d93c699), [Commit 88e987e](https://github.com/Zoto1/TDTT-miniprj/commit/88e987e1bc2a4c2fe7caeda9b2d15b95693f46fb) |
 | Thư Anh | Task 2, Task 3, Task 4 — Xây dựng trang cá nhân, gửi PR và thực hành xử lý xung đột Git | Xây dựng `members/thu-anh.html` với bố cục thích ứng, tám thẻ sở thích có ảnh xem trước và mục liên hệ. Cùng Thư Lê thực hành xử lý xung đột khi sửa tiêu đề `index.html`. | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-anh), [PR #23](https://github.com/Zoto1/TDTT-miniprj/pull/23), [Commit trang và ảnh](https://github.com/Zoto1/TDTT-miniprj/commit/9432f48), [Commit thực hành](https://github.com/Zoto1/TDTT-miniprj/commit/547191d) |
 | Thư Lê | Task 2, Task 3, Task 4 — Trang portfolio và merge conflict | Dựng trang portfolio theo Figma (hero, 10 things, Contact), tách CSS/assets, thêm hiệu ứng; cùng Thư Anh tạo và resolve conflict trên tiêu đề `index.html` | [Branch](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-thu-le), [Commit 02e9ead](https://github.com/Zoto1/TDTT-miniprj/commit/02e9eaded0d86ba692e2398a95f591e45100e2ea), [Conflict branch](https://github.com/Zoto1/TDTT-miniprj/tree/merge-conflict-situation), [Resolve 9c1e099](https://github.com/Zoto1/TDTT-miniprj/commit/9c1e09993bcfd4d6489e06a7dad5653ef1205a78) |
@@ -42,8 +42,15 @@ Trang Sand hiển thị nội dung portfolio cá nhân, hoạt động trên mà
 
 - Feature branch: [`feature/page-sand`](https://github.com/Zoto1/TDTT-miniprj/tree/feature/page-sand)
 - Commit: [`42737b7 - add sand portfolio page`](https://github.com/Zoto1/TDTT-miniprj/commit/42737b77c13c3f1df3751e0d742aa83000910f7a)
+- Pull Request: [PR #7](https://github.com/Zoto1/TDTT-miniprj/pull/7), đã merge vào `main`.
 - File HTML: [`members/sand.html`](https://github.com/Zoto1/TDTT-miniprj/blob/feature/page-sand/members/sand.html)
 - Ảnh đại diện: [`assets/sand-avatar.jpg`](https://github.com/Zoto1/TDTT-miniprj/blob/feature/page-sand/assets/sand-avatar.jpg)
+
+#### Task 5 — Hoàn tác liên kết Home trên trang Thiện
+
+Thiện đổi liên kết Home trong `members/thien.html` từ `../index.html` sang `../index-typo.html`. Commit lỗi [`a26a042`](https://github.com/Zoto1/TDTT-miniprj/commit/a26a042) được đưa vào `main` qua [PR #15](https://github.com/Zoto1/TDTT-miniprj/pull/15).
+
+Sand chạy `git revert --no-edit a26a042` trên nhánh `fix/revert-navigation`, tạo commit [`86f43a4`](https://github.com/Zoto1/TDTT-miniprj/commit/86f43a4). Bản sửa đã merge vào `main` qua [PR #17](https://github.com/Zoto1/TDTT-miniprj/pull/17). Kiểm tra mã nguồn trên `main` xác nhận nút Home đã trỏ lại `../index.html`.
 
 ### 3.2. Trang cá nhân của Thư Anh
 
